@@ -28,6 +28,7 @@ Developing a search-and-rescue drone designed to locate a radio distress beacon 
 - **Digital design:** VHDL, Verilog, Vivado
 - **Development:** Linux, Git, GCC, GDB
 - **Circuits:** KiCad, LTspice, Cadence Virtuoso
+- **AI-assisted development:** ChatGPT, Claude, OpenAI Codex
 
 [LinkedIn](https://www.linkedin.com/in/adeb-mujaddidi-a53a56221/)
 
