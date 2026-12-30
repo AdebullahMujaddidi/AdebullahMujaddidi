@@ -1,85 +1,25 @@
 # Adebullah Mujaddidi
 
-### Electrical Engineering | Digital Signal Processing | Embedded Systems
+Electrical Engineering · UC Irvine · Class of 2027
 
-University of California, Irvine | Class of 2027
+I work on wireless communications, digital signal processing and embedded systems. Available for full-time engineering roles beginning July 2027.
 
----
+## Projects
 
-## About Me
-
-I am an Electrical Engineering student at the University of California, Irvine, with a focus on Digital Signal Processing, Embedded Systems, and Autonomous Systems.
-
-My technical interests include hardware-software integration, embedded programming, wireless communication, digital system design, and real-time signal processing.
-
-Alongside my engineering education, I serve as a Sergeant in the United States Army Reserve.
+| Project | Results |
+|---|---|
+| [RAVEN — Senior Design](https://github.com/AdebullahMujaddidi/raven-senior-design) | 503 LoRa packets recorded across two 10–100 m ground sweeps. |
+| [Autonomous Quadcopter](https://github.com/AdebullahMujaddidi/autonomous-quadcopter) | Completed autonomous waypoint mission and AI-assisted takeoff and landing assessments. |
+| [Embedded C Fundamentals](https://github.com/AdebullahMujaddidi/embedded-c-fundamentals) | 12-bit ADC processing application with five passing automated tests. |
 
 ## Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming | Python, C (currently developing) |
-| Digital Design | Verilog, VHDL, FPGA |
-| Embedded Systems | ESP32, Raspberry Pi, Pixhawk |
-| Engineering Software | MATLAB, LTspice, KiCad, Cadence Virtuoso, Vivado |
-| Communication | LoRa, ELRS, UART |
-| Development | Ubuntu Linux, Git, GitHub, GCC, GDB |
-| Autonomous Systems | ArduPilot, PX4, Mission Planner |
+- **Programming:** C, Python, MATLAB
+- **Embedded and RF:** ESP32, LoRa, ELRS, UART, ArduPilot
+- **Digital design:** VHDL, Verilog, Vivado
+- **Development:** Linux, Git, GCC, GDB
+- **Circuits:** KiCad, LTspice, Cadence Virtuoso
 
-## Engineering Projects
+[LinkedIn](https://www.linkedin.com/in/adeb-mujaddidi-a53a56221/)
 
-### RAVEN — Autonomous RF Localization System
-- Wireless signal localization using LoRa technology.
-- GPS-based RSSI and SNR measurements.
-- Raspberry Pi companion computer integration.
-- Autonomous navigation and directional antenna systems.
-
-### Unmanned Aerial Systems
-- FPV drone assembly and system integration.
-- Flight controller configuration and calibration.
-- Radio communication and telemetry.
-- Hardware troubleshooting and flight testing.
-
-### Embedded C Development
-- Statistical data analysis.
-- Arrays, pointers, functions, and sorting algorithms.
-- Linux-based compilation and debugging.
-- Git version control.
-
-## Education
-
-**University of California, Irvine**
-- Bachelor of Science in Electrical Engineering
-- Expected graduation: 2027
-
-**Modesto Junior College**
-- Associate in Science for Transfer — Computer Science
-- Associate in Science for Transfer — Mathematics
-- Associate in Science for Transfer — Physics
-- Associate in Science — Engineering
-- Associate in Arts — Language and Rationality
-- Graduated with honors
-
-## Currently Learning
-
-- Embedded C programming
-- Memory management and optimization
-- Microcontroller programming
-- Embedded Linux
-- Real-time digital signal processing
-
-## Professional Interests
-
-- Embedded Systems Engineering
-- Digital Signal Processing
-- Firmware Engineering
-- FPGA and Digital Design
-- Aerospace and Autonomous Systems
-
-## Career Availability
-
-Open to full-time electrical engineering opportunities beginning in July 2027.
-
----
-
-*This portfolio documents my engineering projects, technical development, and ongoing learning.*
+AI assisted with portfolio documentation and selected analysis and example code.
