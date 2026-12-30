@@ -31,5 +31,3 @@ Developing a search-and-rescue drone designed to locate a radio distress beacon 
 - **AI-assisted development:** ChatGPT, Claude, OpenAI Codex
 
 [LinkedIn](https://www.linkedin.com/in/adeb-mujaddidi-a53a56221/)
-
-AI assisted with portfolio documentation and selected analysis and example code.
