@@ -8,9 +8,18 @@ I work on wireless communications, digital signal processing and embedded system
 
 | Project | Results |
 |---|---|
-| [RAVEN — Senior Design](https://github.com/AdebullahMujaddidi/raven-senior-design) | 503 LoRa packets recorded across two 10–100 m ground sweeps. |
 | [Autonomous Quadcopter](https://github.com/AdebullahMujaddidi/autonomous-quadcopter) | Completed autonomous waypoint mission and AI-assisted takeoff and landing assessments. |
 | [Embedded C Fundamentals](https://github.com/AdebullahMujaddidi/embedded-c-fundamentals) | 12-bit ADC processing application with five passing automated tests. |
+
+## Current Project
+
+**R.A.V.E.N. — Senior Design | In Progress**
+
+Developing a search-and-rescue drone designed to locate a radio distress beacon using RF signal measurements. My contributions include 915 MHz LoRa communication, link-budget calculations, ESP32-S3/SX1262 bench integration, MATLAB simulations and ground RF testing.
+
+**Technologies:** LoRa, ESP32-S3, SX1262, MATLAB, Python and planned Orange Pi integration.
+
+**Expected completion:** February 2027.
 
 ## Technical Skills
 
